@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  app:
+    image: python:3.10-slim
+    command: ["python", "-c", "print('Hello from app container')"]
+
+  exporter:
+    image: prom/node-exporter
